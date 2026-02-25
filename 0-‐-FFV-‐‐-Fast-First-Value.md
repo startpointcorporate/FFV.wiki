@@ -147,7 +147,7 @@ Start with:
 
 Then explore:
 * [3-‐-Architectural-Invariants](3-‐-Architectural-Invariants)
-* [4---Star-Roles](4---Star-Roles)
+* [4---Star-Roles](4-‐-Star-Roles)
 ------------------------------------------------------------------------
 
 FFV is engineering for the AI-accelerated decade.
