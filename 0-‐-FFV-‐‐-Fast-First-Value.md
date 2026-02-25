@@ -143,12 +143,8 @@ All other documents must align with Governance.
 
 Start with:
 
-→ \[\[Definition\]\] → \[\[Philosophy\]\] → \[\[Governance\]\]
 
 Then explore:
-
-→ \[\[Architectural Invariants\]\] → \[\[Star Roles\]\] →
-\[\[Zero-Authority AI\]\]
 
 ------------------------------------------------------------------------
 
