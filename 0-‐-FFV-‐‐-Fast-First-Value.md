@@ -142,7 +142,8 @@ All other documents must align with Governance.
 # Next Steps
 
 Start with:
-[1-‐-Definition](1-‐-Definition)
+* [1-‐-Definition](1-‐-Definition)
+* [2-‐-Philosophy](2-‐-Philosophy)
 
 Then explore:
 
