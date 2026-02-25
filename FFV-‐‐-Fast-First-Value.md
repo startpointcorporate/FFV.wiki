@@ -1,4 +1,4 @@
-# FFV --- Fast First Value
+# FFV -- Fast First Value
 
 ## AI-Augmented Product & Delivery Operating System
 
